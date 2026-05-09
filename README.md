@@ -1,4 +1,7 @@
 # Web Builder
+editor login
+username:admin
+password:admin
 
 Web Builder is a Vvveb CMS based website-builder workspace configured for local Docker development and generated theme editing. It includes the Vvveb application code, bundled themes, plugins, database install scripts, and a generated `foyr-design-studio` theme that is currently selected in `config/sites.php`.
 
