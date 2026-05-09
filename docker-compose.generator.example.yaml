@@ -1,0 +1,13 @@
+# Optional override for the external generator workflow used during local website generation.
+#
+# Copy this file to docker-compose.generator.yaml, update the host paths if your
+# folders differ, then run:
+#
+#   docker compose -f docker-compose.yaml -f docker-compose.generator.yaml up -d
+
+services:
+  php:
+    volumes:
+      - ../templates:/var/www/html/public/templates:ro
+      - ../generator/public/sites:/var/www/html/public/sites:rw
+      - ../generator/public/media:/var/www/html/public/media:ro

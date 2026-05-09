@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <link rel="icon" href="/favicon.ico">
+  <base href="@@base_href">
+  <title>Vvveb - Dashboard</title>
+  <link href="css/admin.css" rel="stylesheet">
+</head>
+
+<body class="home">
+  <div id="container">
+    <div class="sidebar" data-v-component-site>
+      <div class="logo">
+        <a href="{$this.adminPath}index.php" class="img" title="{$site.description.title}">
+          <img src="" data-v-site-logo>
+          <img src="" data-v-site-logo-dark>
+        </a>
+      </div>
+
+      <nav class="navbar navbar-expand-md">
+        <div class="logo">
+          <a href="/admin" class="img">
+            <img src="" data-v-site-logo>
+            <img src="" data-v-site-logo-dark>
+          </a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarNav" aria-controls="sidebarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="sidebarNav">
+          <ul class="nav navbar-nav flex-column" data-v-menu>
+            <li class="nav-item" data-v-menu-item>
+              <a class="nav-link d-none d-md-block" href="/admin" data-v-menu-item-url>
+                <i class="icon-grid-outline" data-v-menu-item-icon></i>
+                <img src="#" class="icon-img" data-v-menu-item-icon-img>
+                <span class="title" data-v-menu-item-name>Dashboard</span>
+                <span class="badge badge-primary" data-v-menu-item-badge></span>
+              </a>
+              <a class="nav-link mobile d-block d-md-none" href="/admin" data-v-menu-item-url>
+                <i class="icon-grid-outline" data-v-menu-item-icon></i>
+                <img src="#" class="icon-img" data-v-menu-item-icon-img>
+                <span class="title" data-v-menu-item-name>Dashboard</span>
+                <span class="badge badge-primary" data-v-menu-item-badge></span>
+              </a>
+              <ul class="dropdown-menu sub-menu fade" data-v-submenu>
+                <li class="nav-item" data-v-submenu-item>
+                  <a href="#" class="nav-link" data-v-submenu-item-url>
+                    <i class="" data-v-submenu-item-icon></i>
+                    <img src="#" class="icon-img" data-v-submenu-item-icon-img>
+                    <span data-v-submenu-item-name>Submenu</span>
+                    <span class="text-muted" data-v-submenu-item-subtitle></span>
+                    <span class="badge badge-primary" data-v-submenu-item-badge></span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="content">
+      <div class="content-body">
+        <div class="container-fluid py-4 py-lg-5">
+          <div class="d-flex flex-column flex-lg-row justify-content-between gap-3 mb-4">
+            <div>
+              <div class="text-muted text-uppercase small mb-2">Editor-only workspace</div>
+              <h1 class="h2 mb-2">Website handoff hub</h1>
+              <p class="text-muted mb-0">Only the page editor, curated pages, media library, and site settings remain available.</p>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-primary" href="#" data-v-homepage-url>Edit homepage</a>
+              <a class="btn btn-outline-secondary" href="#" target="_blank" data-v-live-site-url>View live site</a>
+              <a class="btn btn-outline-secondary" href="#" data-v-media-url>Media library</a>
+              <a class="btn btn-outline-secondary" href="#" data-v-settings-url>Site settings</a>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-xl-8">
+              <div class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between align-items-start mb-3">
+                    <div>
+                      <div class="text-muted text-uppercase small mb-1">Curated pages</div>
+                      <h2 class="h4 mb-0">Edit surface</h2>
+                    </div>
+                    <a class="btn btn-sm btn-outline-secondary" href="#" data-v-pages-url>Open page list</a>
+                  </div>
+
+                  <div class="row g-3" data-v-editor-pages>
+                    <div class="col-12 col-md-6" data-v-editor-page>
+                      <div class="border rounded-3 h-100 p-3 d-flex flex-column gap-3">
+                        <div class="d-flex justify-content-between align-items-start gap-3">
+                          <div>
+                            <div class="fw-semibold" data-v-page-title>Home</div>
+                            <div class="text-muted small" data-v-page-path>/</div>
+                          </div>
+                          <span class="badge text-bg-light text-uppercase" data-v-page-status>Ready</span>
+                        </div>
+
+                        <div class="small text-muted">
+                          Template: <span data-v-page-template>index.html</span>
+                        </div>
+
+                        <div class="mt-auto d-flex flex-wrap gap-2">
+                          <a class="btn btn-sm btn-primary" href="#" data-v-page-design-url>Edit design</a>
+                          <a class="btn btn-sm btn-outline-secondary" href="#" data-v-page-edit-url>Edit content</a>
+                          <a class="btn btn-sm btn-outline-secondary" href="#" target="_blank" data-v-page-view-url>View page</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-xl-4">
+              <div class="card border-0 shadow-sm mb-4">
+                <div class="card-body p-4">
+                  <div class="text-muted text-uppercase small mb-1">Status</div>
+                  <h2 class="h4 mb-3">Site snapshot</h2>
+                  <dl class="row mb-0">
+                    <dt class="col-5 text-muted">Active site</dt>
+                    <dd class="col-7 mb-2" data-v-active-site>1</dd>
+                    <dt class="col-5 text-muted">Theme</dt>
+                    <dd class="col-7 mb-2" data-v-active-theme>default</dd>
+                    <dt class="col-5 text-muted">Last backup</dt>
+                    <dd class="col-7 mb-0" data-v-last-backup>No backups yet</dd>
+                  </dl>
+                </div>
+              </div>
+
+              <div class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+                  <div class="text-muted text-uppercase small mb-1">Shortcuts</div>
+                  <h2 class="h4 mb-3">Operator tools</h2>
+                  <div class="d-grid gap-2">
+                    <a class="btn btn-outline-secondary text-start" href="#" data-v-homepage-url>Edit homepage</a>
+                    <a class="btn btn-outline-secondary text-start" href="#" target="_blank" data-v-live-site-url>View live site</a>
+                    <a class="btn btn-outline-secondary text-start" href="#" data-v-media-url>Manage uploads</a>
+                    <a class="btn btn-outline-secondary text-start" href="#" data-v-settings-url>Update site settings</a>
+                    <a class="btn btn-outline-secondary text-start" href="#" data-v-profile-url>Profile</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="page-loading-status" class="progress progress-bar"></div>
+  <script id="popper-js" src="js/popper.min.js"></script>
+  <script id="bootstrap-js" src="js/bootstrap.min.js"></script>
+  <script id="theme-js" src="js/theme.js"></script>
+  <script id="admin-js" type="module" src="/js/admin.js"></script>
+
+  <div class="modal fade" id="heartBeatLogin" data-bs-backdrop="static" tabindex="-1" aria-labelledby="heartBeatLogin" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <span class="modal-title" id="heartBeatLogin">
+            <h5>Session has expired</h5>
+            <span>Login to resume your work</span>
+          </span>
+          <button type="button" class="btn-close me-2" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-5"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed end-0 bottom-0 me-4 my-4">
+    <div class="toast" role="alert" aria-live="assertive" aria-atomic="true" id="bottom-toast">
+      <div class="toast-header bg-success bg-opacity-10 border-0 py-1">
+        <strong class="me-auto">Notice</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body py-2">
+        <div class="message"><div>Saved.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed end-0 top-0 me-4 my-4">
+    <div class="toast" role="alert" aria-live="assertive" aria-atomic="true" id="top-toast">
+      <div class="toast-header bg-success bg-opacity-10 border-0 py-1">
+        <strong class="me-auto">Notice</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body py-2">
+        <div class="message"><div>Saved.</div></div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Dependency folders installed locally
+/vendor/
+/node_modules/
+public/themes/**/node_modules/
+public/admin/**/node_modules/
+tinymce-dist/
+
+# Local Vvveb configuration generated during install
+/config/db.php
+
+# Runtime state, caches, and generated files
+/storage/cache/*
+!/storage/cache/.gitignore
+/storage/compiled-templates/*
+!/storage/compiled-templates/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+!/storage/logs/.htaccess
+/storage/backup/*
+!/storage/backup/.gitignore
+!/storage/backup/.htaccess
+/storage/model/**
+!/storage/model/**/
+!/storage/model/**/.gitignore
+/storage/sqlite/*.db
+/storage/current-generated-site.json
+
+/public/page-cache/*
+!/public/page-cache/.gitignore
+/public/assets-cache/*
+!/public/assets-cache/.gitignore
+/public/image-cache/*
+!/public/image-cache/.gitignore
+public/themes/**/backup/*
+!public/themes/**/backup/.gitignore
+
+# Local generated/experiment themes. Keep the active shared theme
+# public/themes/foyr-design-studio/ in Git.
+/public/themes/atelier-design-studio/
+/public/themes/chokidar-test/
+/public/themes/codex-design-studio/
+/public/themes/definitely-not-codex-design-studio/
+/public/themes/not-codex/
+/public/themes/pages-test/
+/public/themes/step-reorder-test-for-page-creation/
+/public/themes/test-design-studio/
+/public/themes/trial-design-studio/
+/public/themes/yedechale-design-studio/
+
+# Build artifacts
+latest.zip
+latest.7z
+*.map
+*.map.*
+*.log
+*.tmp
+
+# IDE and OS metadata
+.codelite
+*.phprj
+*.workspace
+.DS_Store
+Thumbs.db
